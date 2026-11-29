@@ -1,0 +1,66 @@
+name: Build guide
+
+on:
+  schedule:
+    # every 3 days at 02:17 UTC (the guide covers 5 days, so there is always a day or more of overlap)
+    - cron: '17 2 */3 * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-guide
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # iptv-org's open-source grabber, pinned to a tested version
+      - name: Get the grabber
+        run: |
+          git clone --quiet https://github.com/iptv-org/epg.git grabber
+          git -C grabber checkout --quiet 3b035389cc0977f9e3e3d1276f22306957c3a467
+          cd grabber && npm ci --no-audit --no-fund --loglevel=error
+
+      - name: Grab listings
+        continue-on-error: true
+        run: |
+          python3 build/build_guide.py grab-list > grabber/our.channels.xml
+          cd grabber
+          npm run grab --silent -- --channels=our.channels.xml --days=6 --maxConnections=4 --output=../grabbed.xml
+
+      - name: Build guide
+        run: |
+          python3 build/build_guide.py build --grabbed grabbed.xml --days 5 \
+            --logo-base "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/logos"
+
+      - name: Publish guide
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view guide >/dev/null 2>&1 || \
+            gh release create guide --title "Guide" --notes "Updated automatically every 3 days."
+          gh release upload guide guide.xml.gz --clobber
+
+      # committing status.json also keeps the schedule alive (GitHub pauses
+      # schedules in repositories with no activity for 60 days)
+      - name: Save status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add status.json
+          git commit --quiet -m "Guide status $(date -u +%F)" || exit 0
+          git push --quiet
