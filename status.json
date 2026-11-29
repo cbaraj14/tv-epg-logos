@@ -1,19 +1,19 @@
 {
- "built": "2026-11-29 14:54 UTC",
+ "built": "2026-11-29 15:10 UTC",
  "channels": {
   "9x-jalwa": {
    "days_ahead": 5.0,
-   "programmes": 246,
+   "programmes": 252,
    "source": "airtelxstream.in"
   },
   "9xm": {
    "days_ahead": 5.0,
-   "programmes": 251,
+   "programmes": 257,
    "source": "airtelxstream.in"
   },
   "acc-network": {
    "days_ahead": 5.0,
-   "programmes": 108,
+   "programmes": 109,
    "source": "tvguide.com"
   },
   "animal-planet-hindi": {
@@ -23,7 +23,7 @@
   },
   "aradana-tv": {
    "days_ahead": 5.0,
-   "programmes": 246,
+   "programmes": 252,
    "source": "airtelxstream.in"
   },
   "b4u-kadak": {
@@ -43,12 +43,12 @@
   },
   "bein-sports": {
    "days_ahead": 5.0,
-   "programmes": 126,
+   "programmes": 119,
    "source": "tvpassport.com"
   },
   "bein-sports-usa": {
    "days_ahead": 5.0,
-   "programmes": 126,
+   "programmes": 119,
    "source": "tvpassport.com"
   },
   "bhakti-tv": {
@@ -68,12 +68,12 @@
   },
   "boogle-bollywood": {
    "days_ahead": 3.1,
-   "programmes": 180,
+   "programmes": 178,
    "source": "IN1"
   },
   "calvary-tv": {
    "days_ahead": 3.1,
-   "programmes": 150,
+   "programmes": 149,
    "source": "IN1"
   },
   "cbs-sports-network": {
@@ -88,7 +88,7 @@
   },
   "colors-2": {
    "days_ahead": 5.0,
-   "programmes": 111,
+   "programmes": 117,
    "source": "airtelxstream.in"
   },
   "colors-cineplex": {
@@ -103,7 +103,7 @@
   },
   "colors-rishtey": {
    "days_ahead": 0.6,
-   "programmes": 28,
+   "programmes": 27,
    "source": "IN4"
   },
   "dangal": {
@@ -118,7 +118,7 @@
   },
   "darshana-tv": {
    "days_ahead": 5.0,
-   "programmes": 219,
+   "programmes": 218,
    "source": "dishtv.in"
   },
   "discovery-hindi": {
@@ -128,7 +128,7 @@
   },
   "espn": {
    "days_ahead": 5.0,
-   "programmes": 112,
+   "programmes": 107,
    "source": "tvpassport.com"
   },
   "espn-2": {
@@ -173,17 +173,17 @@
   },
   "fox-sports-racing": {
    "days_ahead": 5.0,
-   "programmes": 152,
-   "source": "tUS"
+   "programmes": 151,
+   "source": "tvpassport.com"
   },
   "fs1": {
    "days_ahead": 5.0,
-   "programmes": 116,
+   "programmes": 117,
    "source": "tvguide.com"
   },
   "fs2": {
    "days_ahead": 5.0,
-   "programmes": 118,
+   "programmes": 117,
    "source": "tvguide.com"
   },
   "golf-channel": {
@@ -213,7 +213,7 @@
   },
   "madha-tv": {
    "days_ahead": 5.0,
-   "programmes": 247,
+   "programmes": 253,
    "source": "airtelxstream.in"
   },
   "marquee-sports": {
@@ -223,7 +223,7 @@
   },
   "mavtv": {
    "days_ahead": 5.0,
-   "programmes": 177,
+   "programmes": 178,
    "source": "tUS"
   },
   "mlb-network": {
@@ -233,7 +233,7 @@
   },
   "msg-2": {
    "days_ahead": 5.0,
-   "programmes": 22,
+   "programmes": 16,
    "source": "tvpassport.com"
   },
   "mutv": {
@@ -253,12 +253,12 @@
   },
   "nbc-sports-boston": {
    "days_ahead": 2.6,
-   "programmes": 81,
+   "programmes": 80,
    "source": "US2"
   },
   "nbc-sports-california": {
    "days_ahead": 2.6,
-   "programmes": 96,
+   "programmes": 95,
    "source": "US2"
   },
   "nbc-sports-chicago": {
@@ -268,7 +268,7 @@
   },
   "nbc-sports-philadelphia": {
    "days_ahead": 2.7,
-   "programmes": 78,
+   "programmes": 77,
    "source": "US2"
   },
   "nbc-sports-washington": {
@@ -283,17 +283,17 @@
   },
   "nesn": {
    "days_ahead": 5.0,
-   "programmes": 129,
+   "programmes": 130,
    "source": "tUS"
   },
   "news-24": {
    "days_ahead": 1.4,
-   "programmes": 33,
+   "programmes": 32,
    "source": "pwIN"
   },
   "nfl-network": {
    "days_ahead": 5.0,
-   "programmes": 103,
+   "programmes": 104,
    "source": "tvguide.com"
   },
   "nfl-red-zone": {
@@ -328,7 +328,7 @@
   },
   "ptc-simran": {
    "days_ahead": 5.0,
-   "programmes": 141,
+   "programmes": 147,
    "source": "airtelxstream.in"
   },
   "racing": {
@@ -338,17 +338,17 @@
   },
   "racing-tv": {
    "days_ahead": 5.0,
-   "programmes": 89,
+   "programmes": 88,
    "source": "sky.com"
   },
   "redbull-tv": {
    "days_ahead": 3.1,
-   "programmes": 127,
+   "programmes": 126,
    "source": "IN1"
   },
   "sec-network": {
    "days_ahead": 5.0,
-   "programmes": 100,
+   "programmes": 99,
    "source": "tvguide.com"
   },
   "shemaroo-tv": {
@@ -363,7 +363,7 @@
   },
   "sidharth-bhakti": {
    "days_ahead": 3.1,
-   "programmes": 127,
+   "programmes": 126,
    "source": "IN1"
   },
   "sky-racing-1": {
@@ -373,12 +373,12 @@
   },
   "sky-sport-1": {
    "days_ahead": 5.0,
-   "programmes": 108,
+   "programmes": 107,
    "source": "sky.co.nz"
   },
   "sky-sport-3": {
    "days_ahead": 5.0,
-   "programmes": 110,
+   "programmes": 111,
    "source": "sky.co.nz"
   },
   "sky-sport-5": {
@@ -388,7 +388,7 @@
   },
   "sky-sport-7": {
    "days_ahead": 5.0,
-   "programmes": 93,
+   "programmes": 94,
    "source": "sky.co.nz"
   },
   "sky-sport-premier-league": {
@@ -423,17 +423,17 @@
   },
   "sky-sports-golf": {
    "days_ahead": 5.0,
-   "programmes": 94,
+   "programmes": 93,
    "source": "tUK"
   },
   "sky-sports-main-event": {
    "days_ahead": 5.0,
-   "programmes": 79,
+   "programmes": 78,
    "source": "tUK"
   },
   "sky-sports-mix": {
    "days_ahead": 5.0,
-   "programmes": 206,
+   "programmes": 205,
    "source": "tUK"
   },
   "sky-sports-news": {
@@ -473,17 +473,17 @@
   },
   "sony-pal": {
    "days_ahead": 5.0,
-   "programmes": 274,
+   "programmes": 276,
    "source": "airtelxstream.in"
   },
   "sony-sab": {
    "days_ahead": 5.0,
-   "programmes": 246,
+   "programmes": 252,
    "source": "airtelxstream.in"
   },
   "sony-sab-2": {
    "days_ahead": 5.0,
-   "programmes": 246,
+   "programmes": 252,
    "source": "airtelxstream.in"
   },
   "sony-sab-uk": {
@@ -498,27 +498,27 @@
   },
   "sony-yay": {
    "days_ahead": 5.0,
-   "programmes": 583,
+   "programmes": 584,
    "source": "airtelxstream.in"
   },
   "spectrum-sportsnet": {
    "days_ahead": 2.6,
-   "programmes": 73,
+   "programmes": 72,
    "source": "US2"
   },
   "sportsgrid": {
    "days_ahead": 2.6,
-   "programmes": 51,
+   "programmes": 50,
    "source": "US2"
   },
   "sportsman-channel": {
    "days_ahead": 2.6,
-   "programmes": 137,
+   "programmes": 136,
    "source": "US2"
   },
   "sportsnet-360": {
    "days_ahead": 5.0,
-   "programmes": 124,
+   "programmes": 118,
    "source": "tvpassport.com"
   },
   "sportsnet-east": {
@@ -528,7 +528,7 @@
   },
   "sportsnet-one": {
    "days_ahead": 5.0,
-   "programmes": 112,
+   "programmes": 106,
    "source": "tvpassport.com"
   },
   "sportsnet-ontario": {
@@ -543,7 +543,7 @@
   },
   "sportsnet-world": {
    "days_ahead": 5.0,
-   "programmes": 111,
+   "programmes": 104,
    "source": "tvpassport.com"
   },
   "sri-sankara-tv": {
@@ -613,22 +613,22 @@
   },
   "star-plus": {
    "days_ahead": 5.0,
-   "programmes": 179,
+   "programmes": 185,
    "source": "airtelxstream.in"
   },
   "star-plus-2": {
    "days_ahead": 5.0,
-   "programmes": 179,
+   "programmes": 185,
    "source": "airtelxstream.in"
   },
   "star-sports-1-hindi": {
    "days_ahead": 5.0,
-   "programmes": 254,
+   "programmes": 255,
    "source": "airtelxstream.in"
   },
   "star-sports-2-hindi": {
    "days_ahead": 5.0,
-   "programmes": 259,
+   "programmes": 260,
    "source": "airtelxstream.in"
   },
   "star-utsav": {
@@ -648,7 +648,7 @@
   },
   "svbc-3": {
    "days_ahead": 3.1,
-   "programmes": 132,
+   "programmes": 131,
    "source": "IN1"
   },
   "travel-xp-hindi": {
@@ -658,12 +658,12 @@
   },
   "tv": {
    "days_ahead": 5.0,
-   "programmes": 235,
+   "programmes": 241,
    "source": "airtelxstream.in"
   },
   "tv-2": {
    "days_ahead": 5.0,
-   "programmes": 235,
+   "programmes": 241,
    "source": "airtelxstream.in"
   },
   "uk-zee-cinema-uk": {
@@ -678,7 +678,7 @@
   },
   "yes-network": {
    "days_ahead": 5.0,
-   "programmes": 130,
+   "programmes": 125,
    "source": "tvpassport.com"
   },
   "zee-action": {
@@ -688,7 +688,7 @@
   },
   "zee-anmol": {
    "days_ahead": 0.6,
-   "programmes": 35,
+   "programmes": 34,
    "source": "IN4"
   },
   "zee-anmol-cinema": {
@@ -718,12 +718,12 @@
   },
   "zee-tv": {
    "days_ahead": 5.0,
-   "programmes": 236,
+   "programmes": 241,
    "source": "airtelxstream.in"
   },
   "zee-tv-2": {
    "days_ahead": 5.0,
-   "programmes": 236,
+   "programmes": 241,
    "source": "airtelxstream.in"
   },
   "zee-tv-uk": {
