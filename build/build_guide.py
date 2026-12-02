@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# build_guide.py  v1.0.0
+# build_guide.py  v1.1.0
 #
 # Builds guide.xml.gz for the channels in channels.json.
 #   python3 build/build_guide.py grab-list  > grab.channels.xml   # channel list for the iptv-org grabber
@@ -107,11 +107,16 @@ def build(channels, sources, grabbed, days, logo_base):
             status['channels'][c['id']] = {'source': None, 'days_ahead': 0}
             continue
         label, ps = best
-        n = 0
-        for p in sorted(ps, key=lambda p: p.get('start')):
-            s, e = when(p.get('start')), when(p.get('stop'))
-            if not s or not e or e < keep_from or s > keep_to:
+        n, last_end = 0, None
+        # sorted by real start time; repeated rows and rows that start inside the
+        # previous programme (revised copies) are left out
+        for s, e, p in sorted(((when(p.get('start')), when(p.get('stop')), p) for p in ps
+                               if when(p.get('start')) and when(p.get('stop'))), key=lambda t: (t[0], t[1])):
+            if e < keep_from or s > keep_to or e <= s:
                 continue
+            if last_end and s < last_end:
+                continue
+            last_end = e
             p.set('channel', c['id'])
             out.write(ET.tostring(p, encoding='unicode').strip() + '\n')
             n += 1

@@ -66,18 +66,7 @@
  {
   "id": "animal-planet-hindi",
   "name": "Animal Planet Hindi",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "IN1",
@@ -181,13 +170,7 @@
  {
   "id": "bein-sports",
   "name": "beIN Sports",
-  "grab": [
-   {
-    "site": "tvpassport.com",
-    "site_id": "bein-sport-canada-hd/13247",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "US2",
@@ -197,15 +180,129 @@
   "logo": true
  },
  {
+  "id": "bein-sports-1",
+  "name": "beIN Sports 1",
+  "grab": [],
+  "sources": [
+   [
+    "BEIN1",
+    "beIN_SPORTS1_DIGITAL_Mono_EN.bein"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "bein-sports-1-au",
+  "name": "beIN Sports 1 (AU)",
+  "grab": [],
+  "sources": [
+   [
+    "AU1",
+    "beINSports1.au"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "bein-sports-2",
+  "name": "beIN Sports 2",
+  "grab": [],
+  "sources": [
+   [
+    "BEIN1",
+    "beIN_SPORTS2_DIGITAL_Mono_EN.bein"
+   ]
+  ],
+  "logo": true
+ },
+ {
+  "id": "bein-sports-3-au",
+  "name": "beIN Sports 3 (AU)",
+  "grab": [],
+  "sources": [
+   [
+    "AU1",
+    "beINSports3.au"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "bein-sports-4",
+  "name": "beIN Sports 4",
+  "grab": [],
+  "sources": [
+   [
+    "BEIN1",
+    "beIN_SPORTS4_DIGITAL_Mono_EN.bein"
+   ]
+  ],
+  "logo": true
+ },
+ {
+  "id": "bein-sports-5",
+  "name": "beIN Sports 5",
+  "grab": [],
+  "sources": [
+   [
+    "BEIN1",
+    "beIN_SPORTS5_DIGITAL_Mono_EN.bein"
+   ]
+  ],
+  "logo": true
+ },
+ {
+  "id": "bein-sports-6",
+  "name": "beIN Sports 6",
+  "grab": [],
+  "sources": [
+   [
+    "BEIN1",
+    "beIN_SPORTS6_DIGITAL_Mono-d-1_AR.bein"
+   ]
+  ],
+  "logo": true
+ },
+ {
+  "id": "bein-sports-7",
+  "name": "beIN Sports 7",
+  "grab": [],
+  "sources": [
+   [
+    "BEIN1",
+    "beIN_SPORTS7_DIGITAL_Mono_EN.bein"
+   ]
+  ],
+  "logo": true
+ },
+ {
+  "id": "bein-sports-english-1",
+  "name": "beIN Sports English 1",
+  "grab": [],
+  "sources": [
+   [
+    "BEIN1",
+    "beIN_SPORTS1_ENGLISH_Digital_Mono_EN.bein"
+   ]
+  ],
+  "logo": true
+ },
+ {
+  "id": "bein-sports-english-2",
+  "name": "BeIN Sports English 2",
+  "grab": [],
+  "sources": [
+   [
+    "BEIN1",
+    "beIN_SPORTS2_ENGLISH_Digital_Mono_EN.bein"
+   ]
+  ],
+  "logo": true
+ },
+ {
   "id": "bein-sports-usa",
   "name": "Bein Sports (USA)",
-  "grab": [
-   {
-    "site": "tvpassport.com",
-    "site_id": "bein-sport-canada-hd/13247",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "US2",
@@ -217,18 +314,7 @@
  {
   "id": "bhakti-tv",
   "name": "Bhakti TV",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "IN1",
@@ -310,18 +396,7 @@
  {
   "id": "cbs-sports-network",
   "name": "CBS Sports Network",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "US2",
@@ -336,12 +411,12 @@
   "grab": [
    {
     "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
+    "site_id": "LIVETV_LIVETVCHANNEL_COLORS_HD",
     "lang": "en"
    },
    {
     "site": "dishtv.in",
-    "site_id": "140066",
+    "site_id": "158144",
     "lang": "en"
    }
   ],
@@ -400,29 +475,6 @@
   "logo": true
  },
  {
-  "id": "colors-cineplex-uk",
-  "name": "Colors Cineplex UK",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
-  "sources": [
-   [
-    "IN4",
-    "COLORS.CINEPLEX.in"
-   ]
-  ],
-  "logo": true
- },
- {
   "id": "colors-rishtey",
   "name": "Colors Rishtey",
   "grab": [],
@@ -437,18 +489,7 @@
  {
   "id": "dangal",
   "name": "Dangal",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "IN4",
@@ -499,20 +540,32 @@
   "logo": true
  },
  {
-  "id": "discovery-hindi",
-  "name": "Discovery Hindi",
+  "id": "dd-sports",
+  "name": "DD Sports",
   "grab": [
    {
     "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
+    "site_id": "LIVETV_LIVETVCHANNEL_DD_SPORTS_HD",
     "lang": "en"
    },
    {
     "site": "dishtv.in",
-    "site_id": "140066",
+    "site_id": "158255",
     "lang": "en"
    }
   ],
+  "sources": [
+   [
+    "IN4",
+    "DD.Sports.in"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "discovery-hindi",
+  "name": "Discovery Hindi",
+  "grab": [],
   "sources": [
    [
     "IN1",
@@ -529,21 +582,12 @@
     "site": "sky.co.nz",
     "site_id": "60",
     "lang": "en"
-   },
-   {
-    "site": "tvpassport.com",
-    "site_id": "espn-hd/3036",
-    "lang": "en"
    }
   ],
   "sources": [
    [
     "AU1",
     "ESPN.au"
-   ],
-   [
-    "US2",
-    "ESPN.HD.us2"
    ]
   ],
   "logo": true
@@ -572,6 +616,29 @@
   "logo": true
  },
  {
+  "id": "espn-us",
+  "name": "ESPN",
+  "grab": [
+   {
+    "site": "tvpassport.com",
+    "site_id": "espn-hd/3036",
+    "lang": "en"
+   },
+   {
+    "site": "tvguide.com",
+    "site_id": "9200006937",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "US2",
+    "ESPN.HD.us2"
+   ]
+  ],
+  "logo": true
+ },
+ {
   "id": "espnu",
   "name": "ESPNU",
   "grab": [
@@ -595,15 +662,32 @@
   "logo": true
  },
  {
-  "id": "eurosport-1",
-  "name": "EUROSPORT 1",
+  "id": "eurosport",
+  "name": "EUROSPORT",
   "grab": [
    {
-    "site": "sky.com",
-    "site_id": "DE#1202",
-    "lang": "de"
+    "site": "airtelxstream.in",
+    "site_id": "LIVETV_LIVETVCHANNEL_EUROSPORT",
+    "lang": "en"
+   },
+   {
+    "site": "dishtv.in",
+    "site_id": "157802",
+    "lang": "en"
    }
   ],
+  "sources": [
+   [
+    "IN1",
+    "Eurosport.in"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "eurosport-1",
+  "name": "EUROSPORT 1",
+  "grab": [],
   "sources": [
    [
     "tUK",
@@ -613,20 +697,22 @@
   "logo": true
  },
  {
-  "id": "fox-cricket-501",
-  "name": "FOX CRICKET 501",
+  "id": "fight-network",
+  "name": "FIGHT Network",
   "grab": [
    {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
+    "site": "tvpassport.com",
+    "site_id": "fight-network-canada/3433",
     "lang": "en"
    }
   ],
+  "sources": [],
+  "logo": false
+ },
+ {
+  "id": "fox-cricket-501",
+  "name": "FOX CRICKET 501",
+  "grab": [],
   "sources": [
    [
     "AU1",
@@ -704,13 +790,7 @@
  {
   "id": "fs1",
   "name": "FS1",
-  "grab": [
-   {
-    "site": "tvguide.com",
-    "site_id": "9233008440",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "US2",
@@ -722,13 +802,7 @@
  {
   "id": "fs2",
   "name": "FS2",
-  "grab": [
-   {
-    "site": "tvguide.com",
-    "site_id": "9200009884",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "US2",
@@ -738,30 +812,38 @@
   "logo": true
  },
  {
-  "id": "golf-channel",
-  "name": "Golf Channel",
+  "id": "goldmines",
+  "name": "GOLDMINES",
   "grab": [
    {
-    "site": "tvpassport.com",
-    "site_id": "golf-channel-usa-hd/6039",
+    "site": "airtelxstream.in",
+    "site_id": "LIVETV_LIVETVCHANNEL_GOLDMINES",
     "lang": "en"
    },
    {
-    "site": "tvguide.com",
-    "site_id": "9233005443",
+    "site": "dishtv.in",
+    "site_id": "143087",
     "lang": "en"
    }
   ],
-  "sources": [
-   [
-    "US2",
-    "Golf.Channel.HD.us2"
-   ]
-  ],
+  "sources": [],
   "logo": true
  },
  {
-  "id": "golf-channel-2",
+  "id": "goldmines-bollywood",
+  "name": "GOLDMINES BOLLYWOOD",
+  "grab": [
+   {
+    "site": "dishtv.in",
+    "site_id": "143089",
+    "lang": "en"
+   }
+  ],
+  "sources": [],
+  "logo": true
+ },
+ {
+  "id": "golf-channel",
   "name": "Golf Channel",
   "grab": [
    {
@@ -804,18 +886,7 @@
  {
   "id": "investigation-discovery-hindi",
   "name": "Investigation Discovery Hindi",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "IN4",
@@ -827,24 +898,26 @@
  {
   "id": "krishna-vani",
   "name": "Krishna Vani",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "IN1",
     "Krishna.Vani.in"
    ]
   ],
+  "logo": false
+ },
+ {
+  "id": "lfc-tv",
+  "name": "LFC TV",
+  "grab": [
+   {
+    "site": "sky.com",
+    "site_id": "GB#3845",
+    "lang": "en"
+   }
+  ],
+  "sources": [],
   "logo": false
  },
  {
@@ -866,29 +939,6 @@
    [
     "IN1",
     "Madha.TV.in"
-   ]
-  ],
-  "logo": true
- },
- {
-  "id": "marquee-sports",
-  "name": "Marquee Sports",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
-  "sources": [
-   [
-    "US2",
-    "Marquee.Sports.Network.HD.us2"
    ]
   ],
   "logo": true
@@ -929,22 +979,22 @@
   "logo": true
  },
  {
-  "id": "msg-2",
-  "name": "MSG 2",
+  "id": "motortrend",
+  "name": "Motortrend",
   "grab": [
    {
-    "site": "tvpassport.com",
-    "site_id": "msg-2-hd/31491",
+    "site": "tvguide.com",
+    "site_id": "9233003479",
     "lang": "en"
    }
   ],
   "sources": [
    [
     "US2",
-    "MSG2.HD.us2"
+    "MOTORTREND.HD.us2"
    ]
   ],
-  "logo": true
+  "logo": false
  },
  {
   "id": "mutv",
@@ -967,18 +1017,7 @@
  {
   "id": "nat-geo-wild-hindi",
   "name": "Nat Geo Wild HINDI",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "IN4",
@@ -1011,111 +1050,22 @@
   "logo": true
  },
  {
-  "id": "nbc-sports-boston",
-  "name": "NBC Sports Boston",
-  "grab": [],
-  "sources": [
-   [
-    "US2",
-    "NBC.Sports.Boston.HD.us2"
-   ]
-  ],
-  "logo": true
- },
- {
-  "id": "nbc-sports-california",
-  "name": "NBC Sports California",
-  "grab": [],
-  "sources": [
-   [
-    "US2",
-    "NBC.Sports.California.SAT.us2"
-   ]
-  ],
-  "logo": true
- },
- {
-  "id": "nbc-sports-chicago",
-  "name": "NBC Sports Chicago",
-  "grab": [],
-  "sources": [
-   [
-    "US2",
-    "NBC.Sports.4K.us2"
-   ]
-  ],
-  "logo": true
- },
- {
-  "id": "nbc-sports-philadelphia",
-  "name": "NBC Sports Philadelphia",
-  "grab": [],
-  "sources": [
-   [
-    "US2",
-    "NBC.Sports.Philadelphia.HD.us2"
-   ]
-  ],
-  "logo": true
- },
- {
-  "id": "nbc-sports-washington",
-  "name": "NBC Sports Washington",
-  "grab": [],
-  "sources": [
-   [
-    "US2",
-    "NBC.Sports.4K.us2"
-   ]
-  ],
-  "logo": true
- },
- {
-  "id": "nepal-1",
-  "name": "Nepal 1",
+  "id": "nba-tv-canada",
+  "name": "NBA TV Canada",
   "grab": [
    {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
+    "site": "tvpassport.com",
+    "site_id": "nba-tv-canada-tv-hd/3615",
     "lang": "en"
    }
   ],
   "sources": [
    [
-    "pwIN",
-    "577312"
+    "CA2",
+    "NBA.TV.Canada.HD.ca2"
    ]
   ],
-  "logo": true
- },
- {
-  "id": "nesn",
-  "name": "NESN",
-  "grab": [],
-  "sources": [
-   [
-    "tUS",
-    "I434.35038.gracenote.com"
-   ]
-  ],
-  "logo": true
- },
- {
-  "id": "news-24",
-  "name": "News 24",
-  "grab": [],
-  "sources": [
-   [
-    "pwIN",
-    "577284"
-   ]
-  ],
-  "logo": true
+  "logo": false
  },
  {
   "id": "nfl-network",
@@ -1188,6 +1138,29 @@
   "logo": true
  },
  {
+  "id": "outdoor-channel",
+  "name": "Outdoor Channel",
+  "grab": [
+   {
+    "site": "tvpassport.com",
+    "site_id": "outdoor-channel-us-hd/4638",
+    "lang": "en"
+   },
+   {
+    "site": "tvguide.com",
+    "site_id": "9233003538",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "US2",
+    "Outdoor.Channel.HD.us2"
+   ]
+  ],
+  "logo": false
+ },
+ {
   "id": "pictures",
   "name": "&pictures",
   "grab": [
@@ -1236,13 +1209,7 @@
  {
   "id": "premier-sports-1",
   "name": "Premier Sports 1",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#1192",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "UK1",
@@ -1275,29 +1242,6 @@
   "logo": true
  },
  {
-  "id": "racing",
-  "name": "Racing",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
-  "sources": [
-   [
-    "UK1",
-    "Racing.TV.HD.uk"
-   ]
-  ],
-  "logo": true
- },
- {
   "id": "racing-tv",
   "name": "Racing TV",
   "grab": [
@@ -1311,18 +1255,6 @@
    [
     "UK1",
     "Racing.TV.HD.uk"
-   ]
-  ],
-  "logo": true
- },
- {
-  "id": "redbull-tv",
-  "name": "RedBull TV",
-  "grab": [],
-  "sources": [
-   [
-    "IN1",
-    "Red.Bull.TV.in"
    ]
   ],
   "logo": true
@@ -1376,18 +1308,7 @@
  {
   "id": "shraddha-mh1",
   "name": "Shraddha MH1",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "IN4",
@@ -1421,6 +1342,18 @@
   "logo": true
  },
  {
+  "id": "sky-racing-2",
+  "name": "Sky Racing 2",
+  "grab": [],
+  "sources": [
+   [
+    "AU1",
+    "SkyRacing2.au"
+   ]
+  ],
+  "logo": false
+ },
+ {
   "id": "sky-sport-1",
   "name": "Sky Sport 1",
   "grab": [
@@ -1437,6 +1370,24 @@
    ]
   ],
   "logo": true
+ },
+ {
+  "id": "sky-sport-2",
+  "name": "Sky Sport 2",
+  "grab": [
+   {
+    "site": "sky.co.nz",
+    "site_id": "52",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "NZ1",
+    "Sky.Sport.2.nz"
+   ]
+  ],
+  "logo": false
  },
  {
   "id": "sky-sport-3",
@@ -1457,6 +1408,24 @@
   "logo": true
  },
  {
+  "id": "sky-sport-4",
+  "name": "Sky Sport 4",
+  "grab": [
+   {
+    "site": "sky.co.nz",
+    "site_id": "54",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "NZ1",
+    "Sky.Sport.4.nz"
+   ]
+  ],
+  "logo": false
+ },
+ {
   "id": "sky-sport-5",
   "name": "Sky Sport 5",
   "grab": [
@@ -1475,6 +1444,24 @@
   "logo": true
  },
  {
+  "id": "sky-sport-6",
+  "name": "Sky Sport 6",
+  "grab": [
+   {
+    "site": "sky.co.nz",
+    "site_id": "56",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "NZ1",
+    "Sky.Sport.6.nz"
+   ]
+  ],
+  "logo": false
+ },
+ {
   "id": "sky-sport-7",
   "name": "Sky Sport 7",
   "grab": [
@@ -1491,6 +1478,24 @@
    ]
   ],
   "logo": true
+ },
+ {
+  "id": "sky-sport-9",
+  "name": "Sky Sport 9",
+  "grab": [
+   {
+    "site": "sky.co.nz",
+    "site_id": "59",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "NZ1",
+    "Sky.Sport.9.nz"
+   ]
+  ],
+  "logo": false
  },
  {
   "id": "sky-sport-premier-league",
@@ -1525,13 +1530,7 @@
  {
   "id": "sky-sports-action",
   "name": "Sky Sports Action",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#1703",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "tUK",
@@ -1543,13 +1542,7 @@
  {
   "id": "sky-sports-cricket",
   "name": "Sky Sports Cricket",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#1702",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "tUK",
@@ -1561,13 +1554,7 @@
  {
   "id": "sky-sports-f1",
   "name": "Sky Sports F1",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#3835",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "tUK",
@@ -1579,13 +1566,7 @@
  {
   "id": "sky-sports-football",
   "name": "Sky Sports Football",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#3843",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "UK1",
@@ -1597,13 +1578,7 @@
  {
   "id": "sky-sports-golf",
   "name": "Sky Sports Golf",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#1094",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "tUK",
@@ -1615,13 +1590,7 @@
  {
   "id": "sky-sports-main-event",
   "name": "Sky Sports Main Event",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#1701",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "tUK",
@@ -1633,13 +1602,7 @@
  {
   "id": "sky-sports-mix",
   "name": "Sky Sports Mix",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#4090",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "tUK",
@@ -1651,13 +1614,7 @@
  {
   "id": "sky-sports-news",
   "name": "Sky Sports News",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#1340",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "tUK",
@@ -1669,13 +1626,7 @@
  {
   "id": "sky-sports-premier-league",
   "name": "Sky Sports Premier League",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#1096",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "tUK",
@@ -1687,13 +1638,7 @@
  {
   "id": "sky-sports-racing",
   "name": "Sky Sports Racing",
-  "grab": [
-   {
-    "site": "sky.com",
-    "site_id": "GB#4037",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "tUK",
@@ -1774,18 +1719,7 @@
  {
   "id": "sony-max-uk",
   "name": "Sony Max UK",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "UK1",
@@ -1859,7 +1793,15 @@
    [
     "IN4",
     "SONY.SAB.in"
-   ],
+   ]
+  ],
+  "logo": true
+ },
+ {
+  "id": "sony-sab-2-uk",
+  "name": "SONY SAB",
+  "grab": [],
+  "sources": [
    [
     "UK1",
     "SONY.SAB.uk"
@@ -1868,27 +1810,40 @@
   "logo": true
  },
  {
-  "id": "sony-sab-uk",
-  "name": "Sony Sab UK",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "id": "sony-ten-1",
+  "name": "SONY TEN 1",
+  "grab": [],
   "sources": [
    [
-    "IN4",
-    "SONY.SAB.in"
+    "IN1",
+    "Sony.Ten.1.HD.in"
    ]
   ],
-  "logo": true
+  "logo": false
+ },
+ {
+  "id": "sony-ten-2",
+  "name": "SONY TEN 2",
+  "grab": [],
+  "sources": [
+   [
+    "IN1",
+    "Sony.Ten.2.HD.in"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "sony-ten-5",
+  "name": "SONY TEN 5",
+  "grab": [],
+  "sources": [
+   [
+    "IN1",
+    "Sony.Ten.5.HD.in"
+   ]
+  ],
+  "logo": false
  },
  {
   "id": "sony-wah",
@@ -1937,18 +1892,6 @@
   "logo": true
  },
  {
-  "id": "spectrum-sportsnet",
-  "name": "Spectrum SportsNet",
-  "grab": [],
-  "sources": [
-   [
-    "US2",
-    "Spectrum.SportsNet.Lakers.HD.us2"
-   ]
-  ],
-  "logo": true
- },
- {
   "id": "sportsgrid",
   "name": "SportsGrid",
   "grab": [],
@@ -1991,29 +1934,6 @@
   "logo": true
  },
  {
-  "id": "sportsnet-east",
-  "name": "SportsNet East",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
-  "sources": [
-   [
-    "CA2",
-    "Sportsnet.East.HD.ca2"
-   ]
-  ],
-  "logo": false
- },
- {
   "id": "sportsnet-one",
   "name": "SportsNet One",
   "grab": [
@@ -2030,52 +1950,6 @@
    ]
   ],
   "logo": true
- },
- {
-  "id": "sportsnet-ontario",
-  "name": "SportsNet Ontario",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
-  "sources": [
-   [
-    "CA2",
-    "Sportsnet.Ontario.HD.ca2"
-   ]
-  ],
-  "logo": false
- },
- {
-  "id": "sportsnet-west",
-  "name": "SportsNet West",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
-  "sources": [
-   [
-    "CA2",
-    "Sportsnet.West.HD.ca2"
-   ]
-  ],
-  "logo": false
  },
  {
   "id": "sportsnet-world",
@@ -2098,18 +1972,7 @@
  {
   "id": "sri-sankara-tv",
   "name": "Sri Sankara TV",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "IN1",
@@ -2121,18 +1984,7 @@
  {
   "id": "sri-venkateshwar-bhakti",
   "name": "Sri Venkateshwar Bhakti",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "IN1",
@@ -2176,29 +2028,6 @@
    {
     "site": "dishtv.in",
     "site_id": "159101",
-    "lang": "en"
-   }
-  ],
-  "sources": [
-   [
-    "IN4",
-    "STAR.BHARAT.in"
-   ]
-  ],
-  "logo": true
- },
- {
-  "id": "star-bharat-uk",
-  "name": "Star Bharat UK",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
     "lang": "en"
    }
   ],
@@ -2372,29 +2201,6 @@
   "logo": true
  },
  {
-  "id": "star-gold-uk",
-  "name": "Star Gold UK",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
-  "sources": [
-   [
-    "IN4",
-    "STAR.GOLD.in"
-   ]
-  ],
-  "logo": true
- },
- {
   "id": "star-plus",
   "name": "Star Plus",
   "grab": [
@@ -2441,14 +2247,32 @@
   "logo": true
  },
  {
-  "id": "star-sports-1-hindi",
-  "name": "STAR SPORTS 1 Hindi",
+  "id": "star-sports-1",
+  "name": "Star Sports 1",
   "grab": [
    {
     "site": "airtelxstream.in",
-    "site_id": "LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HD_HINDI",
+    "site_id": "LIVETV_LIVETVCHANNEL_STAR_SPORTS_1_HD",
     "lang": "en"
    },
+   {
+    "site": "dishtv.in",
+    "site_id": "143835",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "IN4",
+    "STAR.SPORTS.1.HD.in"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "star-sports-1-hindi",
+  "name": "STAR SPORTS 1 Hindi",
+  "grab": [
    {
     "site": "dishtv.in",
     "site_id": "143838",
@@ -2462,6 +2286,29 @@
    ]
   ],
   "logo": true
+ },
+ {
+  "id": "star-sports-2",
+  "name": "Star Sports 2",
+  "grab": [
+   {
+    "site": "airtelxstream.in",
+    "site_id": "LIVETV_LIVETVCHANNEL_STAR_SPORTS_2_HD",
+    "lang": "en"
+   },
+   {
+    "site": "dishtv.in",
+    "site_id": "143844",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "IN4",
+    "STAR.SPORTS.2.HD.in"
+   ]
+  ],
+  "logo": false
  },
  {
   "id": "star-sports-2-hindi",
@@ -2485,6 +2332,75 @@
    ]
   ],
   "logo": true
+ },
+ {
+  "id": "star-sports-3",
+  "name": "Star Sports 3",
+  "grab": [
+   {
+    "site": "airtelxstream.in",
+    "site_id": "LIVETV_LIVETVCHANNEL_STAR_SPORTS_3",
+    "lang": "en"
+   },
+   {
+    "site": "dishtv.in",
+    "site_id": "143846",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "IN4",
+    "STAR.SPORTS.3.in"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "star-sports-select-1",
+  "name": "STAR SPORTS SELECT 1",
+  "grab": [
+   {
+    "site": "airtelxstream.in",
+    "site_id": "LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_1_HD",
+    "lang": "en"
+   },
+   {
+    "site": "dishtv.in",
+    "site_id": "143848",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "IN4",
+    "STAR.SPORTS.SELECT.1.HD.in"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "star-sports-select-2",
+  "name": "STAR SPORTS SELECT 2",
+  "grab": [
+   {
+    "site": "airtelxstream.in",
+    "site_id": "LIVETV_LIVETVCHANNEL_STAR_SPORTS_SELECT_2_HD",
+    "lang": "en"
+   },
+   {
+    "site": "dishtv.in",
+    "site_id": "143850",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "IN4",
+    "STAR.SPORTS.SELECT.2.HD.in"
+   ]
+  ],
+  "logo": false
  },
  {
   "id": "star-utsav",
@@ -2558,20 +2474,32 @@
   "logo": true
  },
  {
-  "id": "travel-xp-hindi",
-  "name": "Travel_XP Hindi",
+  "id": "tennis-channel",
+  "name": "Tennis Channel",
   "grab": [
    {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
+    "site": "tvpassport.com",
+    "site_id": "the-tennis-channel-hd/7051",
     "lang": "en"
    },
    {
-    "site": "dishtv.in",
-    "site_id": "140066",
+    "site": "tvguide.com",
+    "site_id": "9200017917",
     "lang": "en"
    }
   ],
+  "sources": [
+   [
+    "US2",
+    "Tennis.Channel.HD.us2"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "travel-xp-hindi",
+  "name": "Travel_XP Hindi",
+  "grab": [],
   "sources": [
    [
     "IN1",
@@ -2579,6 +2507,96 @@
    ]
   ],
   "logo": true
+ },
+ {
+  "id": "tsn-1",
+  "name": "TSN 1",
+  "grab": [
+   {
+    "site": "tvpassport.com",
+    "site_id": "tsn1/11",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "CA2",
+    "TSN.1.ca2"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "tsn-2",
+  "name": "TSN 2",
+  "grab": [
+   {
+    "site": "tvpassport.com",
+    "site_id": "tsn2/4294",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "CA2",
+    "TSN.2.ca2"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "tsn-3",
+  "name": "TSN 3",
+  "grab": [
+   {
+    "site": "tvpassport.com",
+    "site_id": "tsn3/13719",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "CA2",
+    "TSN.3.ca2"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "tsn-4",
+  "name": "TSN 4",
+  "grab": [
+   {
+    "site": "tvpassport.com",
+    "site_id": "tsn4/279",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "CA2",
+    "TSN.4.ca2"
+   ]
+  ],
+  "logo": false
+ },
+ {
+  "id": "tsn-5",
+  "name": "TSN 5",
+  "grab": [
+   {
+    "site": "tvpassport.com",
+    "site_id": "tsn5/278",
+    "lang": "en"
+   }
+  ],
+  "sources": [
+   [
+    "CA2",
+    "TSN.5.ca2"
+   ]
+  ],
+  "logo": false
  },
  {
   "id": "tv",
@@ -2627,65 +2645,43 @@
   "logo": true
  },
  {
-  "id": "uk-zee-cinema-uk",
-  "name": "|UK| ZEE CINEMA UK",
+  "id": "tva-sports",
+  "name": "TVA Sports",
   "grab": [
    {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
+    "site": "tvpassport.com",
+    "site_id": "tva-sports/9823",
     "lang": "en"
    }
   ],
   "sources": [
    [
-    "IN4",
-    "Zee.Cinema.UK.in"
+    "CA2",
+    "TVA.Sports.HD.ca2"
    ]
   ],
-  "logo": true
+  "logo": false
+ },
+ {
+  "id": "tva-sports-2",
+  "name": "TVA Sports 2",
+  "grab": [],
+  "sources": [
+   [
+    "CA2",
+    "TVA.Sports.2.HD.ca2"
+   ]
+  ],
+  "logo": false
  },
  {
   "id": "willow-cricket",
   "name": "Willow Cricket",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "US2",
     "Willow.Cricket.HD.us2"
-   ]
-  ],
-  "logo": true
- },
- {
-  "id": "yes-network",
-  "name": "Yes Network",
-  "grab": [
-   {
-    "site": "tvpassport.com",
-    "site_id": "yes-network/1953",
-    "lang": "en"
-   }
-  ],
-  "sources": [
-   [
-    "US2",
-    "Yes.Network.us2"
    ]
   ],
   "logo": true
@@ -2797,7 +2793,15 @@
    [
     "IN4",
     "ZEE.CINEMA.in"
-   ],
+   ]
+  ],
+  "logo": true
+ },
+ {
+  "id": "zee-cinema-2-uk",
+  "name": "Zee Cinema",
+  "grab": [],
+  "sources": [
    [
     "UK1",
     "Zee.Cinema.uk"
@@ -2875,43 +2879,9 @@
   "logo": true
  },
  {
-  "id": "zee-tv-uk",
-  "name": "ZEE TV UK",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
-  "sources": [
-   [
-    "IN4",
-    "Zee.TV.HD.UK.in"
-   ]
-  ],
-  "logo": true
- },
- {
   "id": "zoom-tv",
   "name": "Zoom TV",
-  "grab": [
-   {
-    "site": "airtelxstream.in",
-    "site_id": "DISTROTV_LIVETVCHANNEL_4595",
-    "lang": "en"
-   },
-   {
-    "site": "dishtv.in",
-    "site_id": "140066",
-    "lang": "en"
-   }
-  ],
+  "grab": [],
   "sources": [
    [
     "IN1",

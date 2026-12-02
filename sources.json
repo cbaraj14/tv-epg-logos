@@ -1,12 +1,12 @@
 {
  "AU1": "https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz",
+ "BEIN1": "https://epgshare01.online/epgshare01/epg_ripper_BEIN1.xml.gz",
  "CA2": "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz",
  "IN1": "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
  "IN4": "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
  "NZ1": "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz",
  "UK1": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
  "US2": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
- "pwIN": "https://epg.pw/xmltv/epg_IN.xml.gz",
  "tUK": "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/UK_guide.xml.gz",
  "tUS": "https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/US_guide.xml.gz"
 }
