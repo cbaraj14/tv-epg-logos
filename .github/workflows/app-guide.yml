@@ -1,0 +1,42 @@
+name: Build app guide
+
+# A small guide for the Samsung TV app (it cannot unpack the big public XMLTV files itself):
+# the channels in app_channels.json, from 3 hours ago to 48 hours ahead, as one JSON file.
+on:
+  schedule:
+    - cron: '41 */6 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-app-guide
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Get this repository's own guide
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download guide -p guide.xml.gz --clobber || echo "no guide release yet"
+
+      - name: Build app guide
+        run: python3 build/build_app_guide.py --gh guide.xml.gz --out app-guide.json
+
+      - name: Publish app guide
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view app-guide >/dev/null 2>&1 || \
+            gh release create app-guide --title "App guide" --notes "Small guide for the TV apps. Updated automatically every 6 hours."
+          gh release upload app-guide app-guide.json --clobber
