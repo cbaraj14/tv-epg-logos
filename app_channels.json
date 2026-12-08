@@ -8,7 +8,8 @@
   "UK1": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
   "US2": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
   "pwGB": "https://epg.pw/xmltv/epg_GB.xml.gz",
-  "pwIN": "https://epg.pw/xmltv/epg_IN.xml.gz"
+  "pwIN": "https://epg.pw/xmltv/epg_IN.xml.gz",
+  "TUBI": "https://raw.githubusercontent.com/BuddyChewChew/tubi-scraper/main/tubi_epg.xml"
  },
  "channels": [
   [
@@ -1066,6 +1067,26 @@
   [
    "pwIN",
    "577312"
+  ],
+  [
+   "TUBI",
+   "700418"
+  ],
+  [
+   "TUBI",
+   "556174"
+  ],
+  [
+   "TUBI",
+   "557344"
+  ],
+  [
+   "TUBI",
+   "613763"
+  ],
+  [
+   "TUBI",
+   "555126"
   ]
  ]
 }
